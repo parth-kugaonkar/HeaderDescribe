@@ -1,0 +1,7 @@
+Student_ID → an individual student's ID.
+ Student_Name → the student's name.
+ Course → a collection of courses offered by the course provider (usually an institution) for the purpose of developing a new course.
+ Semester → the course of the semester, or the time in which you are performing a given art activity.
+ GPA → the number of points scored from a given scorecard in a given grade.
+ Attendance_Percentage → the number of participants who attend the event.
+ Exam_Date → a date in the first week of its existence, when a certain date is observed.
